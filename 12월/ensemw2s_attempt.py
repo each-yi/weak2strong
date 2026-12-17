@@ -1,8 +1,7 @@
 """EnsemW2S 방식 재현 시도 (분류 과제로 단순화).
 
   - 원 논문(Agrawal et al., EnsemW2S)은 LLM의 토큰 단위 확률을 AdaBoost 방식으로 결합한다.
-    여기서는 toy_w2s.py의 A/B 이진분류 데이터에 맞게 "샘플 단위" AdaBoost(SAMME, 2-class)로
-    단순화했으므로 토큰 단위 부스팅을 재현했다고 볼 수 없다.
+    여기서는 toy_w2s.py의 A/B 이진분류 데이터에 맞게 "샘플 단위" AdaBoost(SAMME, 2-class)로 구현했다.
 
 절차
   1. weak_train에서 expert를 순서대로 학습 (각 expert는 toy_w2s.WEAK_VIEWS의 한 view)
