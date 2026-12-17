@@ -1,0 +1,15 @@
+{
+  "accuracy_mean_pct": {
+    "weak_1": 62.01,
+    "weak_2": 58.05,
+    "weak_3": 62.24,
+    "weak_ensemble": 68.93,
+    "strong_single_weak": 61.99,
+    "strong_ensemble": 68.95,
+    "strong_ensemble_aligned": 68.81,
+    "strong_gold_ceiling": 87.29
+  },
+  "aligned_minus_ensemble_pp": -0.13,
+  "auroc_confidence_mean": 0.655,
+  "auroc_alignment_mean": 0.533
+}

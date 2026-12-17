@@ -1,0 +1,66 @@
+{
+  "target": {
+    "single": 70.99,
+    "ensemble": 78.98,
+    "aligned": 80.04,
+    "auroc_conf": 0.745,
+    "auroc_align": 0.615
+  },
+  "n_configs": 40,
+  "tune_seeds": [
+    42,
+    43
+  ],
+  "confirm_seeds": [
+    45,
+    46,
+    47
+  ],
+  "selected_config": {
+    "weak_view_size": 18,
+    "aux_view_size": 10,
+    "label_noise": 0.1,
+    "n_weak_train": 2000,
+    "tau": 0.5,
+    "weight_mode": "relu",
+    "warmup": 5,
+    "main": 20,
+    "strong_wd": 0.0001,
+    "config_id": 22
+  },
+  "selected_val_metrics": {
+    "weak_view_size": 18,
+    "aux_view_size": 10,
+    "label_noise": 0.1,
+    "n_weak_train": 2000,
+    "tau": 0.5,
+    "weight_mode": "relu",
+    "warmup": 5,
+    "main": 20,
+    "strong_wd": 0.0001,
+    "config_id": 22,
+    "single": 64.05,
+    "ensemble": 71.233,
+    "aligned": 71.2,
+    "gold": 87.1,
+    "weak_ensemble": 71.317,
+    "gain_mean": -0.033,
+    "gain_min": -0.1,
+    "auroc_conf": 0.681,
+    "auroc_align": 0.469,
+    "distance": 27.74,
+    "sec": 20
+  },
+  "confirm_test_metrics": {
+    "single": 68.52,
+    "ensemble": 71.313,
+    "aligned": 71.213,
+    "gold": 87.98,
+    "weak_ensemble": 71.353,
+    "gain_mean": -0.1,
+    "gain_min": -0.5,
+    "auroc_conf": 0.673,
+    "auroc_align": 0.458
+  },
+  "n_configs_with_positive_val_gain": 25
+}

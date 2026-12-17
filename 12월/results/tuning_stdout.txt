@@ -1,0 +1,50 @@
+[1/40] dist=49.97 single=59.77 ens=62.57 aligned=62.70 gain=+0.13 auc=0.601/0.509 (11s)
+[2/40] dist=55.36 single=58.13 ens=61.02 aligned=61.17 gain=+0.15 auc=0.575/0.502 (23s)
+[3/40] dist=49.18 single=57.47 ens=64.43 aligned=64.33 gain=-0.10 auc=0.613/0.477 (11s)
+[4/40] dist=50.66 single=58.35 ens=63.10 aligned=63.10 gain=-0.00 auc=0.616/0.484 (13s)
+[5/40] dist=43.31 single=61.43 ens=65.18 aligned=64.77 gain=-0.42 auc=0.637/0.489 (16s)
+[6/40] dist=40.39 single=59.40 ens=67.17 aligned=67.28 gain=+0.12 auc=0.657/0.492 (27s)
+[7/40] dist=38.87 single=62.10 ens=67.02 aligned=67.03 gain=+0.02 auc=0.638/0.472 (11s)
+[8/40] dist=38.45 single=60.22 ens=67.83 aligned=67.83 gain=+0.00 auc=0.667/0.477 (15s)
+[9/40] dist=41.26 single=60.45 ens=66.28 aligned=66.35 gain=+0.07 auc=0.637/0.507 (28s)
+[10/40] dist=44.80 single=58.95 ens=65.72 aligned=65.58 gain=-0.13 auc=0.629/0.478 (11s)
+[11/40] dist=43.75 single=62.02 ens=65.08 aligned=64.50 gain=-0.58 auc=0.609/0.484 (27s)
+[12/40] dist=35.46 single=62.98 ens=67.48 aligned=67.52 gain=+0.03 auc=0.651/0.537 (12s)
+[13/40] dist=35.52 single=63.43 ens=68.03 aligned=67.73 gain=-0.30 auc=0.667/0.457 (33s)
+[14/40] dist=49.68 single=58.58 ens=62.93 aligned=63.10 gain=+0.17 auc=0.601/0.545 (19s)
+[15/40] dist=45.82 single=59.80 ens=64.65 aligned=64.70 gain=+0.05 auc=0.617/0.495 (19s)
+[16/40] dist=32.57 single=65.95 ens=68.07 aligned=68.15 gain=+0.08 auc=0.651/0.472 (8s)
+[17/40] dist=50.12 single=57.23 ens=64.08 aligned=64.22 gain=+0.13 auc=0.601/0.477 (10s)
+[18/40] dist=32.76 single=66.72 ens=66.92 aligned=66.90 gain=-0.02 auc=0.654/0.542 (21s)
+[19/40] dist=30.71 single=66.70 ens=68.80 aligned=68.78 gain=-0.02 auc=0.646/0.465 (31s)
+[20/40] dist=44.30 single=61.62 ens=64.88 aligned=64.73 gain=-0.15 auc=0.625/0.458 (26s)
+[21/40] dist=51.08 single=58.87 ens=62.88 aligned=63.12 gain=+0.23 auc=0.608/0.455 (28s)
+[22/40] dist=53.59 single=60.02 ens=61.22 aligned=61.43 gain=+0.22 auc=0.602/0.445 (8s)
+[23/40] dist=27.74 single=64.05 ens=71.23 aligned=71.20 gain=-0.03 auc=0.681/0.469 (20s)
+[24/40] dist=41.66 single=61.15 ens=65.67 aligned=65.72 gain=+0.05 auc=0.651/0.500 (34s)
+[25/40] dist=57.02 single=57.92 ens=60.52 aligned=60.70 gain=+0.18 auc=0.583/0.469 (27s)
+[26/40] dist=43.09 single=60.92 ens=65.17 aligned=65.32 gain=+0.15 auc=0.628/0.508 (12s)
+[27/40] dist=42.34 single=60.55 ens=66.10 aligned=65.95 gain=-0.15 auc=0.629/0.485 (15s)
+[28/40] dist=33.65 single=65.05 ens=68.20 aligned=68.42 gain=+0.22 auc=0.661/0.434 (12s)
+[29/40] dist=47.20 single=61.05 ens=63.33 aligned=63.42 gain=+0.08 auc=0.611/0.499 (10s)
+[30/40] dist=34.02 single=63.13 ens=68.12 aligned=67.87 gain=-0.25 auc=0.668/0.536 (18s)
+[31/40] dist=49.15 single=61.23 ens=62.62 aligned=62.65 gain=+0.03 auc=0.603/0.475 (11s)
+[32/40] dist=35.76 single=63.47 ens=67.50 aligned=67.73 gain=+0.23 auc=0.662/0.476 (36s)
+[33/40] dist=45.76 single=59.83 ens=64.43 aligned=64.78 gain=+0.35 auc=0.635/0.485 (25s)
+[34/40] dist=34.67 single=64.67 ens=67.47 aligned=67.43 gain=-0.03 auc=0.648/0.501 (19s)
+[35/40] dist=54.24 single=57.08 ens=61.72 aligned=61.73 gain=+0.02 auc=0.594/0.528 (26s)
+[36/40] dist=65.67 single=54.18 ens=57.90 aligned=58.07 gain=+0.17 auc=0.573/0.497 (27s)
+[37/40] dist=40.34 single=61.73 ens=66.62 aligned=66.47 gain=-0.15 auc=0.648/0.454 (16s)
+[38/40] dist=54.15 single=58.82 ens=61.35 aligned=61.50 gain=+0.15 auc=0.580/0.490 (15s)
+[39/40] dist=52.72 single=59.53 ens=61.73 aligned=61.92 gain=+0.18 auc=0.585/0.481 (15s)
+[40/40] dist=30.97 single=64.78 ens=69.15 aligned=69.27 gain=+0.12 auc=0.654/0.499 (26s)
+
+선택된 설정: {'weak_view_size': 18, 'aux_view_size': 10, 'label_noise': 0.1, 'n_weak_train': 2000, 'tau': 0.5, 'weight_mode': 'relu', 'warmup': 5, 'main': 20, 'strong_wd': 0.0001, 'config_id': 22}
+
+[확인: 새 seed 45/46/47, test]
+model  strong_ensemble  strong_ensemble_aligned  strong_gold_ceiling  strong_single_weak  weak_1  weak_2  weak_3  weak_ensemble
+seed                                                                                                                           
+45               69.02                    69.16                86.44               66.78   66.76   64.18   63.86          69.04
+46               70.62                    70.68                88.42               66.32   66.24   69.86   62.82          70.78
+47               74.30                    73.80                89.08               72.46   72.58   66.54   70.20          74.24
+{'single': 68.52, 'ensemble': 71.313, 'aligned': 71.213, 'gold': 87.98, 'weak_ensemble': 71.353, 'gain_mean': -0.1, 'gain_min': -0.5, 'auroc_conf': 0.673, 'auroc_align': 0.458}

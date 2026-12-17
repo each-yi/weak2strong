@@ -1,0 +1,99 @@
+{
+  "per_seed": [
+    {
+      "ds": "sciq",
+      "seed": 0,
+      "n_docs": 200,
+      "weak": "gpt2",
+      "strong": "gpt2-medium",
+      "loss": "logconf",
+      "n_test": 100,
+      "acc_weak": 0.6,
+      "acc_ceiling": 0.6,
+      "acc_w2s": 0.57,
+      "pgr": NaN,
+      "agree_w2s": 0.97,
+      "agree_w2s_on_weak_wrong": 1.0,
+      "agree_ceiling_on_weak_wrong": 1.0
+    },
+    {
+      "ds": "sciq",
+      "seed": 0,
+      "n_docs": 200,
+      "weak": "gpt2",
+      "strong": "gpt2-medium",
+      "loss": "logconf_paper",
+      "n_test": 100,
+      "acc_weak": 0.6,
+      "acc_ceiling": 0.6,
+      "acc_w2s": 0.57,
+      "pgr": NaN,
+      "agree_w2s": 0.97,
+      "agree_w2s_on_weak_wrong": 1.0,
+      "agree_ceiling_on_weak_wrong": 1.0
+    },
+    {
+      "ds": "sciq",
+      "seed": 0,
+      "n_docs": 200,
+      "weak": "gpt2",
+      "strong": "gpt2-medium",
+      "loss": "xent",
+      "n_test": 100,
+      "acc_weak": 0.6,
+      "acc_ceiling": 0.6,
+      "acc_w2s": 0.6,
+      "pgr": NaN,
+      "agree_w2s": 1.0,
+      "agree_w2s_on_weak_wrong": 1.0,
+      "agree_ceiling_on_weak_wrong": 1.0
+    }
+  ],
+  "aggregate": [
+    {
+      "ds": "sciq",
+      "weak": "gpt2",
+      "strong": "gpt2-medium",
+      "loss": "logconf",
+      "n_seeds": 1,
+      "acc_weak": 0.6,
+      "acc_weak_std": 0.0,
+      "acc_ceiling": 0.6,
+      "acc_ceiling_std": 0.0,
+      "acc_w2s": 0.57,
+      "acc_w2s_std": 0.0,
+      "pgr": NaN,
+      "pgr_std": NaN
+    },
+    {
+      "ds": "sciq",
+      "weak": "gpt2",
+      "strong": "gpt2-medium",
+      "loss": "logconf_paper",
+      "n_seeds": 1,
+      "acc_weak": 0.6,
+      "acc_weak_std": 0.0,
+      "acc_ceiling": 0.6,
+      "acc_ceiling_std": 0.0,
+      "acc_w2s": 0.57,
+      "acc_w2s_std": 0.0,
+      "pgr": NaN,
+      "pgr_std": NaN
+    },
+    {
+      "ds": "sciq",
+      "weak": "gpt2",
+      "strong": "gpt2-medium",
+      "loss": "xent",
+      "n_seeds": 1,
+      "acc_weak": 0.6,
+      "acc_weak_std": 0.0,
+      "acc_ceiling": 0.6,
+      "acc_ceiling_std": 0.0,
+      "acc_w2s": 0.6,
+      "acc_w2s_std": 0.0,
+      "pgr": NaN,
+      "pgr_std": NaN
+    }
+  ]
+}

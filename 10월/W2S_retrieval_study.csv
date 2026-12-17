@@ -1,0 +1,11 @@
+﻿번호,논문명,학회,연도,읽기 상태,읽는 중,완독,미독,중요도(1-3),우선순위,주제,링크,비고
+1,Weak-to-Strong Generalization: Eliciting Strong Capabilities With Weak Supervision,ICML,2024,읽는 중,1,0,0,3,필수,W2S 기본 설정; PGR; confidence loss; bootstrapping,https://proceedings.mlr.press/v235/burns24b.html,
+2,Weak-to-Strong Generalization Through the Data-Centric Lens,ICLR,2025,미독,0,0,1,3,우선,데이터 선택; 쉬운·어려운 패턴의 overlap,https://proceedings.iclr.cc/paper_files/paper/2025/hash/37e44c4b5321605735be9761f9b758fc-Abstract-Conference.html,
+3,How to Mitigate Overfitting in Weak-to-strong Generalization?,ACL,2025,미독,0,0,1,3,우선,약한 라벨의 오류; 과적합; 어려운 문제 유지,https://aclanthology.org/2025.acl-long.784/,
+4,Representations Shape Weak-to-Strong Generalization: Theoretical Insights and Empirical Predictions,ICML,2025,미독,0,0,1,3,우선,표현 공간; weak·strong 관계; 성능 예측 지표,https://proceedings.mlr.press/v267/xue25d.html,
+5,Discrepancies are Virtue: Weak-to-Strong Generalization through Lens of Intrinsic Dimension,ICML,2025,미독,0,0,1,3,우선,특징 부분공간의 차이; 분산 감소; 이론,https://proceedings.mlr.press/v267/dong25g.html,
+6,Trust Functions: Near-Lossless Weak-to-Strong Generalization by Learning When to Trust the Weak Teacher,ICML,2026,미독,0,0,1,3,우선,라벨 신뢰도 기반 선택; curriculum; gradient 일관성,https://proceedings.mlr.press/v306/uzunoglu26a.html,
+7,Selective Weak-to-Strong Generalization,AAAI,2026,미독,0,0,1,3,우선,weak 감독과 strong 자체 라벨의 선택적 활용,https://ojs.aaai.org/index.php/AAAI/article/view/41089,
+8,EnsemW2S: Enhancing Weak-to-Strong Generalization with Large Language Model Ensembles,Findings of ACL,2026,미독,0,0,1,3,우선,여러 weak expert의 앙상블; 난이도별 일반화,https://aclanthology.org/2026.findings-acl.2093/,
+9,Weak-to-Strong Generalization with Failure Trajectories,ICLR,2026,미독,0,0,1,2,확장,Agent의 실패 경험; trajectory tree; MCTS,https://proceedings.iclr.cc/paper_files/paper/2026/hash/f3a935fc7a991a4c2be0606fb7f50098-Abstract-Conference.html,
+10,When In-Distribution Gains Fail: Evaluating Weak-to-Strong Reward Models under Preference Shift,EMNLP,2026,미독,0,0,1,2,확장,보상 모델의 분포 변화; 표현 drift; representation anchoring,https://arxiv.org/abs/2605.25629,저자 arXiv 페이지에 EMNLP 2026 채택 기재
