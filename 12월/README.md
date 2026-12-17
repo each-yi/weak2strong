@@ -1,5 +1,7 @@
 # 12월: Ensemble 및 Gradient Alignment 기반 W2S
 
+보고서: `W2S_12_1.docx` (1차, toy 실험), `W2S_12_2.docx` (2차, 1차 한계에 대한 선행연구 5편 리뷰와 1월 계획)
+
 ## 실행
 
 ```
